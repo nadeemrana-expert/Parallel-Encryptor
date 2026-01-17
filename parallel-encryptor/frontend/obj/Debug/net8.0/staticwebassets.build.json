@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "Hash": "l3jDqdn7gje06ArjAbh2EAMFnfiOu1rVNG+xRztLeDs=",
+  "Source": "ParallelEncryptor",
+  "BasePath": "_content/ParallelEncryptor",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ParallelEncryptor\\wwwroot",
+      "Source": "ParallelEncryptor",
+      "ContentRoot": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\",
+      "BasePath": "_content/ParallelEncryptor",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\css\\site.css",
+      "SourceId": "ParallelEncryptor",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\",
+      "BasePath": "_content/ParallelEncryptor",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zt9t51qoyv",
+      "Integrity": "B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\encryption.js",
+      "SourceId": "ParallelEncryptor",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\",
+      "BasePath": "_content/ParallelEncryptor",
+      "RelativePath": "js/encryption#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "05njrgoxe7",
+      "Integrity": "HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\encryption.js"
+    },
+    {
+      "Identity": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\wasm-loader.js",
+      "SourceId": "ParallelEncryptor",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\",
+      "BasePath": "_content/ParallelEncryptor",
+      "RelativePath": "js/wasm-loader#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3t6n8i360q",
+      "Integrity": "yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\wasm-loader.js"
+    },
+    {
+      "Identity": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\test.html",
+      "SourceId": "ParallelEncryptor",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\",
+      "BasePath": "_content/ParallelEncryptor",
+      "RelativePath": "test#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nj8im9h1fz",
+      "Integrity": "PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\test.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 16 Jan 2026 19:18:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zt9t51qoyv.css",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 16 Jan 2026 19:18:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zt9t51qoyv"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU="
+        }
+      ]
+    },
+    {
+      "Route": "js/encryption.05njrgoxe7.js",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\encryption.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14042"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:52:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "05njrgoxe7"
+        },
+        {
+          "Name": "label",
+          "Value": "js/encryption.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w="
+        }
+      ]
+    },
+    {
+      "Route": "js/encryption.js",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\encryption.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14042"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:52:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w="
+        }
+      ]
+    },
+    {
+      "Route": "js/wasm-loader.3t6n8i360q.js",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\wasm-loader.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:45:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3t6n8i360q"
+        },
+        {
+          "Name": "label",
+          "Value": "js/wasm-loader.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY="
+        }
+      ]
+    },
+    {
+      "Route": "js/wasm-loader.js",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\wasm-loader.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:45:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY="
+        }
+      ]
+    },
+    {
+      "Route": "test.html",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\test.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6288"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:26:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY="
+        }
+      ]
+    },
+    {
+      "Route": "test.nj8im9h1fz.html",
+      "AssetFile": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\test.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6288"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:26:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nj8im9h1fz"
+        },
+        {
+          "Name": "label",
+          "Value": "test.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY="
+        }
+      ]
+    }
+  ]
+}

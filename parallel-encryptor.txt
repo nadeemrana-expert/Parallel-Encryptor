@@ -1,0 +1,62 @@
+parallel-encryptor
+├── README.md
+├── CMakeLists.txt
+├── Makefile
+├── build_wasm.sh
+├── .gitignore
+├── src
+│   ├── core
+│   │   ├── rsa.c
+│   │   ├── rsa.h
+│   │   ├── aes.c
+│   │   ├── aes.h
+│   │   ├── des.c
+│   │   ├── des.h
+│   │   ├── utils.c
+│   │   └── utils.h
+│   ├── parallel
+│   │   ├── mpi_controller.c
+│   │   ├── mpi_controller.h
+│   │   ├── thread_pool.c
+│   │   └── thread_pool.h
+│   ├── wasm
+│   │   ├── wasm_bindings.c
+│   │   └── wasm_bindings.h
+│   └── main.c
+├── backend
+│   ├── app.py
+│   ├── requirements.txt
+│   └── config.py
+├── frontend
+│   ├── ParallelEncryptor.csproj
+│   ├── Program.cs
+│   ├── appsettings.json
+│   ├── Controllers
+│   │   └── EncryptionController.cs
+│   ├── Models
+│   │   └── EncryptionRequest.cs
+│   ├── Views
+│   │   ├── Shared
+│   │   │   └── _Layout.cshtml
+│   │   └── Encryption
+│   │       └── Index.cshtml
+│   └── wwwroot
+│       ├── css
+│       │   └── site.css
+│       ├── js
+│       │   ├── encryption.js
+│       │   └── wasm-loader.js
+│       └── wasm
+├── docs
+│   ├── architecture.md
+│   ├── parallelism.md
+│   └── wasm.md
+├── tests
+│   ├── test_rsa.c
+│   ├── test_aes.c
+│   └── test_des.c
+└── scripts
+    ├── run_mpi.sh
+    ├── build_all.sh
+    └── test_all.sh
+

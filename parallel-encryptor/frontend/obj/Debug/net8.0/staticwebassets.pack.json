@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\encryption.js",
+      "PackagePath": "staticwebassets\\js\\encryption.js"
+    },
+    {
+      "Id": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\js\\wasm-loader.js",
+      "PackagePath": "staticwebassets\\js\\wasm-loader.js"
+    },
+    {
+      "Id": "D:\\semesters\\6th Semester\\PDC\\Parallel Encryptor\\parallel-encryptor\\frontend\\wwwroot\\test.html",
+      "PackagePath": "staticwebassets\\test.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ParallelEncryptor.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ParallelEncryptor.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ParallelEncryptor.props",
+      "PackagePath": "build\\ParallelEncryptor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ParallelEncryptor.props",
+      "PackagePath": "buildMultiTargeting\\ParallelEncryptor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ParallelEncryptor.props",
+      "PackagePath": "buildTransitive\\ParallelEncryptor.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

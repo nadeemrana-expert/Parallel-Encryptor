@@ -1,0 +1,104 @@
+@{
+    ViewData["Title"] = "Encryption Tool";
+}
+
+<div class="encryption-container">
+    <div class="card">
+        <div class="card-header">
+            <h2>🔐 Encryption Configuration</h2>
+        </div>
+        <div class="card-body">
+            <div class="form-group">
+                <label for="algorithm">🔑 Algorithm</label>
+                <select id="algorithm" class="form-control">
+                    <option value="AES">AES (Advanced Encryption Standard)</option>
+                    <option value="DES">DES (Data Encryption Standard)</option>
+                    <option value="RSA">RSA (Rivest-Shamir-Adleman)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="mode">⚙️ Mode</label>
+                <select id="mode" class="form-control">
+                    <option value="encrypt">🔒 Encrypt</option>
+                    <option value="decrypt">🔓 Decrypt</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="inputText">📝 Input Text/Data</label>
+                <textarea id="inputText" class="form-control" rows="5" placeholder="Enter text to encrypt/decrypt..."></textarea>
+            </div>
+            
+            <div class="form-group" id="keyGroup">
+                <label for="key">🔐 Encryption Key (Hex)</label>
+                <div style="display: flex; gap: 0.5rem;">
+                    <input type="text" id="key" class="form-control" placeholder="e.g., 0123456789abcdef0123456789abcdef" />
+                    <button id="generateKeyBtn" class="btn btn-info" style="white-space: nowrap; padding: 0.75rem 1rem;" title="Generate Random Key">🎲</button>
+                </div>
+                <small class="form-text">AES-128: 32 hex chars, AES-256: 64 hex chars, DES: 16 hex chars</small>
+            </div>
+            
+            <div class="form-group">
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                    <input type="checkbox" id="useParallel" />
+                    <span>⚡ Use Parallel Processing</span>
+                </label>
+            </div>
+            
+            <div class="form-group" id="parallelModeGroup" style="display:none;">
+                <label for="parallelMode">🔄 Parallel Mode</label>
+                <select id="parallelMode" class="form-control">
+                    <option value="thread">🧵 Multi-threading</option>
+                    <option value="mpi">🌐 MPI (Distributed)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                    <input type="checkbox" id="useWasm" />
+                    <span>⚡ Use WebAssembly (Browser-side)</span>
+                </label>
+            </div>
+            
+            <div class="button-group">
+                <button id="processBtn" class="btn btn-primary">🚀 Process</button>
+                <button id="clearBtn" class="btn btn-secondary">🗑️ Clear</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card result-card" id="resultCard" style="display:none;">
+        <div class="card-header">
+            <h2>✨ Result</h2>
+        </div>
+        <div class="card-body">
+            <div class="result-section">
+                <label>📤 Output:</label>
+                <textarea id="outputText" class="form-control" rows="5" readonly></textarea>
+            </div>
+            
+            <div class="result-section">
+                <label>⏱️ Execution Time:</label>
+                <div id="executionTime" class="metric">-</div>
+            </div>
+            
+            <div class="button-group">
+                <button id="copyBtn" class="btn btn-success">📋 Copy to Clipboard</button>
+                <button id="downloadBtn" class="btn btn-info">💾 Download Result</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    console.log('Scripts section loaded');
+</script>
+<script src="~/js/wasm-loader.js"></script>
+<script>
+    console.log('After wasm-loader.js');
+</script>
+<script src="~/js/encryption.js"></script>
+<script>
+    console.log('After encryption.js');
+</script>

@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "parallel-encryptor", "parallel-encryptor", "{64F8274A-6182-F60F-7907-114FD83F829F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "frontend", "frontend", "{403B9519-02AC-041B-9C81-3236516F8B60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParallelEncryptor", "parallel-encryptor\frontend\ParallelEncryptor.csproj", "{269B1E50-45F9-FA3E-0C11-A08360BA9F49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{269B1E50-45F9-FA3E-0C11-A08360BA9F49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{269B1E50-45F9-FA3E-0C11-A08360BA9F49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{269B1E50-45F9-FA3E-0C11-A08360BA9F49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{269B1E50-45F9-FA3E-0C11-A08360BA9F49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{403B9519-02AC-041B-9C81-3236516F8B60} = {64F8274A-6182-F60F-7907-114FD83F829F}
+		{269B1E50-45F9-FA3E-0C11-A08360BA9F49} = {403B9519-02AC-041B-9C81-3236516F8B60}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ABC38F70-84A4-4EEA-A2B3-D147C83C1F38}
+	EndGlobalSection
+EndGlobal

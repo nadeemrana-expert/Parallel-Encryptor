@@ -1,0 +1,334 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 16 Jan 2026 19:18:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.zt9t51qoyv.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10129"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 16 Jan 2026 19:18:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zt9t51qoyv"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-B0Brqtml3KpJeJRiinXxt+XF4IbzGwweXDMjP1rEaGU="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        }
+      ]
+    },
+    {
+      "Route": "js/encryption.05njrgoxe7.js",
+      "AssetFile": "js/encryption.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14042"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:52:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "05njrgoxe7"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w="
+        },
+        {
+          "Name": "label",
+          "Value": "js/encryption.js"
+        }
+      ]
+    },
+    {
+      "Route": "js/encryption.js",
+      "AssetFile": "js/encryption.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14042"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:52:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HAnaq2lgcAa9FIhjTVqteQTq7iRxMEGL3rTpPDhQu+w="
+        }
+      ]
+    },
+    {
+      "Route": "js/wasm-loader.3t6n8i360q.js",
+      "AssetFile": "js/wasm-loader.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:45:24 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3t6n8i360q"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY="
+        },
+        {
+          "Name": "label",
+          "Value": "js/wasm-loader.js"
+        }
+      ]
+    },
+    {
+      "Route": "js/wasm-loader.js",
+      "AssetFile": "js/wasm-loader.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:45:24 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yT3obqv8ArzClXn2hD/iqF9eWzHqHvqaLN/XIwMtvfY="
+        }
+      ]
+    },
+    {
+      "Route": "test.html",
+      "AssetFile": "test.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6288"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:26:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY="
+        }
+      ]
+    },
+    {
+      "Route": "test.nj8im9h1fz.html",
+      "AssetFile": "test.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6288"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 17 Jan 2026 13:26:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nj8im9h1fz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PRpGOBXqCX+slMAxCevyIMF7XzVidZAqX78uNNaHZdY="
+        },
+        {
+          "Name": "label",
+          "Value": "test.html"
+        }
+      ]
+    }
+  ]
+}

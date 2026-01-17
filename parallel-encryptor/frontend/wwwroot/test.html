@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Frontend API Call</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-section { margin: 20px 0; padding: 20px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; margin: 5px; }
+        #log { background: #f0f0f0; padding: 10px; height: 400px; overflow-y: scroll; font-family: monospace; font-size: 12px; }
+        .error { color: red; }
+        .success { color: green; }
+    </style>
+</head>
+<body>
+    <h1>Frontend-Backend Integration Test</h1>
+    
+    <div class="test-section">
+        <h3>Test Parameters</h3>
+        <p>Algorithm: <select id="algorithm">
+            <option value="aes">AES</option>
+            <option value="des">DES</option>
+        </select></p>
+        <p>Mode: <select id="mode">
+            <option value="encrypt">Encrypt</option>
+            <option value="decrypt">Decrypt</option>
+        </select></p>
+        <p>Input Text: <input type="text" id="inputText" value="Hello World Test" style="width: 300px"></p>
+        <p>Key: <input type="text" id="key" value="0123456789abcdef0123456789abcdef" style="width: 400px"></p>
+        <p>Use Parallel: <input type="checkbox" id="useParallel"></p>
+        
+        <button onclick="testFrontendAPI()">Test Frontend API (/Encryption/ProcessEncryption)</button>
+        <button onclick="testBackendAPI()">Test Backend API Direct (http://localhost:8000/api/encrypt)</button>
+        <button onclick="clearLog()">Clear Log</button>
+    </div>
+    
+    <div class="test-section">
+        <h3>Test Results & Log</h3>
+        <div id="log"></div>
+    </div>
+
+    <script>
+        function log(message, type = 'info') {
+            const logDiv = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            const color = type === 'error' ? 'red' : type === 'success' ? 'green' : 'black';
+            logDiv.innerHTML += `<div style="color: ${color}">[${timestamp}] ${message}</div>`;
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        function clearLog() {
+            document.getElementById('log').innerHTML = '';
+        }
+
+        async function testFrontendAPI() {
+            log('=== Testing Frontend API ===');
+            
+            const requestData = {
+                algorithm: document.getElementById('algorithm').value,
+                mode: document.getElementById('mode').value,
+                inputText: document.getElementById('inputText').value,
+                key: document.getElementById('key').value,
+                useParallel: document.getElementById('useParallel').checked,
+                parallelMode: 'thread'
+            };
+            
+            log('Request Data: ' + JSON.stringify(requestData, null, 2));
+            
+            try {
+                log('Sending POST to /Encryption/ProcessEncryption...');
+                
+                const response = await fetch('/Encryption/ProcessEncryption', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(requestData)
+                });
+                
+                log('Response Status: ' + response.status + ' ' + response.statusText);
+                
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    log('Error Response: ' + errorText, 'error');
+                    return;
+                }
+                
+                const data = await response.json();
+                log('Response Data: ' + JSON.stringify(data, null, 2), data.success ? 'success' : 'error');
+                
+                if (data.success) {
+                    log('✓ SUCCESS! Result: ' + data.result.substring(0, 100) + '...', 'success');
+                    log('Execution Time: ' + data.executionTime + ' ms', 'success');
+                } else {
+                    log('✗ FAILED! Error: ' + data.error, 'error');
+                }
+                
+            } catch (error) {
+                log('✗ EXCEPTION: ' + error.message, 'error');
+                console.error(error);
+            }
+        }
+
+        async function testBackendAPI() {
+            log('=== Testing Backend API Direct ===');
+            
+            const requestData = {
+                algorithm: document.getElementById('algorithm').value,
+                mode: document.getElementById('mode').value,
+                inputText: document.getElementById('inputText').value,
+                key: document.getElementById('key').value,
+                useParallel: document.getElementById('useParallel').checked,
+                parallelMode: 'thread'
+            };
+            
+            log('Request Data: ' + JSON.stringify(requestData, null, 2));
+            
+            try {
+                log('Sending POST to http://localhost:8000/api/encrypt...');
+                
+                const response = await fetch('http://localhost:8000/api/encrypt', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(requestData)
+                });
+                
+                log('Response Status: ' + response.status + ' ' + response.statusText);
+                
+                const data = await response.json();
+                log('Response Data: ' + JSON.stringify(data, null, 2), data.success ? 'success' : 'error');
+                
+                if (data.success) {
+                    log('✓ SUCCESS! Result: ' + data.result.substring(0, 100) + '...', 'success');
+                    log('Execution Time: ' + data.executionTime + ' ms', 'success');
+                } else {
+                    log('✗ FAILED! Error: ' + data.error, 'error');
+                }
+                
+            } catch (error) {
+                log('✗ EXCEPTION: ' + error.message, 'error');
+                console.error(error);
+            }
+        }
+    </script>
+</body>
+</html>
